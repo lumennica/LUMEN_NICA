@@ -1,0 +1,33 @@
+{
+  "name": "lumen-nica",
+  "version": "1.0.0-alpha",
+  "description": "Plataforma jurídica IA para Nicaragua - Legal Intelligence Platform",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "build": "echo 'Build script pending'",
+    "test": "echo 'Testing suite pending'"
+  },
+  "keywords": [
+    "legal",
+    "AI",
+    "Nicaragua",
+    "law",
+    "jurídico",
+    "inteligencia artificial"
+  ],
+  "author": "Maria Javiera Barrantes Lopez",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "pg": "^8.11.3",
+    "openai": "^4.26.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
